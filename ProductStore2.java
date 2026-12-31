@@ -40,7 +40,7 @@ public class ProductStore2 {
 
                     case 2:
                         System.out.println("You choose Television");
-                        double TelevisionPrice=45000;
+                        double TelevisionPrice=45000; 
                         System.out.println("Television:"+TelevisionPrice);
                         double secondproduct=ProductDiscount();
                         break;
